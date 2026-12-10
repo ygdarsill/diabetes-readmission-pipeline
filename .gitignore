@@ -1,0 +1,6 @@
+data/
+.env
+*.pem
+.aws/
+__pycache__/
+.venv/
